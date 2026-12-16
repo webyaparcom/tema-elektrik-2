@@ -8,10 +8,10 @@
     "ru": "Расчет"
   },
   "description": {
-    "tr": "Üç adımda elektrik işi teklifi (demo).",
-    "en": "A three-step electrical quote (demo).",
+    "tr": "Üç adımda elektrik işi teklifi.",
+    "en": "A three-step electrical quote.",
     "ar": "عرض سعر لعمل كهربائي في ثلاث خطوات (تجريبي).",
-    "de": "Elektriker-Angebot in drei Schritten (Demo).",
+    "de": "Elektriker-Angebot in drei Schritten.",
     "ru": "Расчет стоимости электромонтажных работ в три шага (демо)."
   },
   "keyword": {
