@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2238,7 +2238,7 @@
           "ru": "Сроки от звонка до решения"
         },
         "metin": {
-          "tr": "Kurgusal demo verileri; gerçek ölçüm değildir.",
+          "tr": "; gerçek ölçüm değildir.",
           "en": "Fictional demo figures; not real measurements.",
           "ar": "بيانات تجريبية افتراضية وليست قياسات حقيقية.",
           "de": "Fiktive Demo-Daten; keine echten Messwerte.",
@@ -2264,7 +2264,7 @@
           "ru": "От предохранителей до зарядных станций"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية.",
           "de": "Fiktive Demo-Daten.",
@@ -2890,7 +2890,7 @@
           "ru": "Три коротких дела с места событий"
         },
         "metin": {
-          "tr": "Kurgusal demo vakalar; kişi adları örnektir.",
+          "tr": "; kişi adları örnektir.",
           "en": "Fictional demo cases; names are examples.",
           "ar": "حالات تجريبية افتراضية؛ الأسماء أمثلة.",
           "de": "Fiktive Demofälle; Personennamen sind Beispiele.",
@@ -2924,7 +2924,7 @@
           "ru": "Что говорят наши клиенты?"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية.",
           "de": "Fiktive Demo-Bewertungen.",
@@ -3117,7 +3117,7 @@
           "ru": "Документы за каждой работой"
         },
         "metin": {
-          "tr": "Rozete dokunun; ne içerdiğini görün. Belgeler kurgusal demo içeriğidir.",
+          "tr": "Rozete dokunun; ne içerdiğini görün. Belgeler.",
           "en": "Tap a badge to see what it covers. Documents are fictional demo content.",
           "ar": "المس الشارة لترى ما تشمله. المستندات محتوى تجريبي افتراضي.",
           "de": "Tippen Sie auf ein Abzeichen, um zu sehen, was es abdeckt. Dokumente sind fiktive Demo-Inhalte.",
@@ -3151,7 +3151,7 @@
           "ru": "От предохранителей до зарядных станций"
         },
         "description": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -4006,7 +4006,7 @@
           "ru": "Faz Elektrik"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -4455,7 +4455,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Faz Elektrik: arıza, pano ve tesisat için Gaziantep'te kurgusal demo servis.",
+          "tr": "Faz Elektrik: arıza, pano ve tesisat için Gaziantep'te.",
           "en": "Faz Electric: a fictional demo service for faults, panels and wiring in Gaziantep.",
           "ar": "فاز للكهرباء: خدمة تجريبية افتراضية للأعطال واللوحات والتمديدات في غازي عنتاب.",
           "de": "Faz Elektrik: fiktiver Demo-Service in Gaziantep für Störungen, Schaltschränke und Installationen.",
@@ -4548,7 +4548,7 @@
         },
         "nlText": {
           "tr": "Yıllık pano ve topraklama kontrolü için hatırlatma alın. Demo sitede veri saklanmaz.",
-          "en": "Get a reminder for the yearly panel and earthing check. No data is stored on this demo site.",
+          "en": "Get a reminder for the yearly panel and earthing check. No data is stored on this",
           "ar": "احصل على تذكير بالفحص السنوي للوحة والتأريض. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Lassen Sie sich an die jährliche Kontrolle von Schaltschrank und Erdung erinnern. Auf der Demo-Website werden keine Daten gespeichert.",
           "ru": "Получайте напоминание о ежегодной проверке щитка и заземления. На демонстрационном сайте данные не сохраняются."
